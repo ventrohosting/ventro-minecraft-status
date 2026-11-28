@@ -26,3 +26,7 @@ Only the address you pass is sent to ventrohosting.com. Nothing is stored for tr
 ## More
 
 Browser version with badge generator: [ventrohosting.com/tools/minecraft-server-status](https://ventrohosting.com/tools/minecraft-server-status) (German). MIT licence.
+
+## About
+
+[VentroHosting](https://ventrohosting.com) rents game servers (Minecraft, Valheim, Terraria and more) with a web control panel. The free tools behind this package are at [ventrohosting.com/tools](https://ventrohosting.com/tools).
