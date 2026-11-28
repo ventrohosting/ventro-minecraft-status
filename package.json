@@ -1,0 +1,18 @@
+{
+  "name": "ventro-minecraft-status",
+  "version": "1.0.0",
+  "description": "Minecraft Java server status (online, players, version, MOTD, latency) from the free VentroHosting API, plus status badge URLs. No dependencies.",
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./index.mjs", "require": "./index.js" } },
+  "files": ["index.js", "index.mjs", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["minecraft", "server-status", "minecraft-server", "ping", "motd", "status-badge", "api-client"],
+  "author": "VentroHosting <info@ventrohosting.com> (https://ventrohosting.com)",
+  "license": "MIT",
+  "homepage": "https://ventrohosting.com/tools/minecraft-server-status",
+  "repository": { "type": "git", "url": "git+https://github.com/ventrohosting/ventro-minecraft-status.git" },
+  "bugs": { "url": "https://github.com/ventrohosting/ventro-minecraft-status/issues" },
+  "engines": { "node": ">=18" }
+}
